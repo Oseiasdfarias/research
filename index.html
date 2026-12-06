@@ -1,134 +1,326 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Oséias D. de Farias </title> <meta name="author" content="Oséias D. de Farias"> <meta name="description" content="Oséias D. de Farias. Research on fault-tolerant, antifragile and predictive control for power converters. "> <meta name="keywords" content="antifragility, control systems, power electronics, multi-agent systems, model predictive control, digital twins"> <meta property="og:site_name" content="Oséias D. de Farias"> <meta property="og:type" content="website"> <meta property="og:title" content="Oséias D. de Farias | about"> <meta property="og:url" content="https://oseiasdfarias.github.io/research/"> <meta property="og:description" content="Oséias D. de Farias. Research on fault-tolerant, antifragile and predictive control for power converters. "> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="about"> <meta name="twitter:description" content="Oséias D. de Farias. Research on fault-tolerant, antifragile and predictive control for power converters. "> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
-  :root {
-    --max-content-width: 930px;
-  }
-</style> <link rel="stylesheet" href="/research/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/research/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%A1&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/research/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://oseiasdfarias.github.io/research/"> <script src="/research/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/research/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
-    initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/research/">about <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/areas/">research </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/cv/">CV </a> </li> <li class="nav-item"> <a class="nav-link" lang="pt" aria-label="Ver esta página em português" href="/research/pt/">PT</a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Oséias</span> D. de Farias </h1> <p class="desc">M.Sc. student at <a href="https://www.ufabc.edu.br/" rel="external nofollow noopener" target="_blank">UFABC</a> and <a href="https://www.ufpa.br/" rel="external nofollow noopener" target="_blank">UFPA</a>.</p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/research/assets/img/oseias-farias-480.webp 480w,/research/assets/img/oseias-farias-800.webp 800w,/research/assets/img/oseias-farias-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/research/assets/img/oseias-farias.jpg?v=9af9986449bc122560a74b3cd4b3e6f5" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="oseias-farias.jpg" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"> </source></picture> </figure> <div class="more-info"> <p>oseias.farias@ufabc.edu.br</p> <p>Brazil</p> </div> </div> <div class="clearfix"> <p>I work on control systems that detect faults and reconfigure themselves, combining multi-agent supervision, predictive control and system identification for power converters.</p> <p>I am pursuing two master’s degrees. At <a href="https://www.ufabc.edu.br/" rel="external nofollow noopener" target="_blank">UFABC</a>, in Electrical and Information Engineering, I research artificial antifragility in a project funded by the U.S. Air Force Office of Scientific Research (AFOSR). At <a href="https://www.ufpa.br/" rel="external nofollow noopener" target="_blank">UFPA</a>, in Applied Computing, I study predictive control and deep reinforcement learning for power electronics.</p> <p>I also build open hardware and digital twins for engineering education, and I maintain <a href="https://github.com/synapsys-lab/synapsys" rel="external nofollow noopener" target="_blank">Synapsys</a>, a Python framework that joins control systems and machine learning. My engineering projects are in my <a href="https://oseiasdfarias.github.io/">portfolio</a>.</p> <h2 style="clear: both"><a href="/research/publications/" style="color: inherit">selected publications</a></h2> <div class="publications"> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CBA</abbr> </div> <div id="defarias2026supervision" class="col-sm-8"> <div class="title">Supervisão Adaptativa de Conversor Buck por Sistema Multiagente com Ciclo Percepção-Raciocínio-Ação e Reconfiguração Autônoma de Controladores</div> <div class="author"> <em>Oséias Dias de Farias</em>, Elyser Estrada Martínez, Julio Cezar Oliveira de Souza Lescano, and Alain Segundo Potts </div> <div class="periodical"> <em>In XXVI Congresso Brasileiro de Automática (CBA 2026)</em>, 2026 </div> <div class="periodical"> Accepted </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a> </div> <div class="abstract hidden"> <p>This article presents a two-level closed-loop architecture for adaptive supervision of a Buck converter based on a Multi-Agent System (MAS) implemented in JADE/FIPA. The outer loop, composed of the SystemMonitor, Brain, and Configurator agents, performs dual monitoring using a Luenberger observer with adaptive CUSUM and a windowed Root Mean Squared Error (RMSE) index. Upon detecting an anomaly in the converter dynamics, the Brain agent performs online ARX(2,2,1) identification and selects between a gain reconfiguration (LQR via DARE) and the synthesis of a new controller (H-infinity), applied through an atomic hot swap that preserves the integral state and ensures a bumpless transition. Software-in-the-Loop results show RMSE reductions of 60.8% in the nominal scenario (9.34% to 3.66%) and 33.3% under stochastic parametric stress (7.95% to 5.30%), with synthesis and hot swap completed in under 500 ms and up to two autonomous reconfigurations per run.</p> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CBA</abbr> </div> <div id="farias2026fcsmpc" class="col-sm-8"> <div class="title">FCS-MPC com ARX Adaptativo via RLS para Controle P-Q Robusto a Variações Paramétricas em Inversores Trifásicos Conectados à Rede</div> <div class="author"> <em>Oséias D. Farias</em> and Raphael B. Teixeira </div> <div class="periodical"> <em>In XXVI Congresso Brasileiro de Automática (CBA 2026)</em>, 2026 </div> <div class="periodical"> Accepted </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a> </div> <div class="abstract hidden"> <p>This paper proposes a model-free Finite Control Set Model Predictive Control (FCS-MPC) strategy for active and reactive power (P-Q) regulation of a three-phase Voltage Source Inverter (VSI) connected to the grid. An ARX(3,2) model, initially parameterized offline, is identified online by a Recursive Least Squares (RLS) algorithm with forgetting factor (lambda = 0.995) after a warm-start phase, replacing the fixed physical model used in conventional FCS-MPC. Two robustness mechanisms are incorporated: a deadzone filter that suppresses parameter updates under low-amplitude prediction errors, and a covariance reset that prevents numerical divergence under low excitation. The proposed approach is validated by simulation in MATLAB/Simulink R2024b under two scenarios: fixed parameters (invariant) and progressive parametric degradation (variant), where L(t) and R(t) follow linear ramps up to 800 mH (about 13 L0) and 95 ohm (about 1.58 R0). In the variant scenario, MPC+RLS online reduces the active power RMSE by 87.9% relative to conventional FCS-MPC (8.08 to 0.98 W) and by 94.0% relative to MPC+ARX fixed (16.43 to 0.98 W), with statistical significance confirmed by the Mann-Whitney U test (p &lt; 0.001).</p> </div> </div> </div> </li> </ol> </div> </div> <div class="social"> <div class="contact-icons"> <a href="mailto:oseias.farias@ufabc.edu.br" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://orcid.org/0009-0005-4960-0271" title="Orcid id" rel="external nofollow noopener" target="_blank"><i class="ai ai-orcid"></i></a> <a href="https://github.com/Oseiasdfarias" title="Github username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-github"></i></a> <a href="https://www.linkedin.com/in/oseiasfarias" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> </div> <div class="contact-note"></div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Oséias D. de Farias. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
-  window.alFolio = {
-    compatBootstrap: false
-  };
-</script> <script src="/research/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/research/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script src="/research/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/research/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/research/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/research/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/research/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/research/assets/al_img_tools/js/zoom.js"></script> <script defer src="/research/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
-    addBackToTop();
-  </script> <script type="module" src="/research/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/research/assets/al_search/js/search-setup.js"></script> <script>
-// get the ninja-keys element
-const ninja = document.querySelector('ninja-keys');
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oséias D. de Farias</title>
+    <meta name="description" content="Oséias D. de Farias. Research on antifragile control, agentic AI supervision and predictive control for power converters.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect x=%228%22 y=%2224%22 width=%2284%22 height=%2252%22 fill=%22%2318181b%22/><path d=%22M30 50h40%22 stroke=%22%23a3e635%22 stroke-width=%228%22/></svg>">
+    <link rel="stylesheet" href="/research/assets/css/main.css">
+  </head>
+  <body>
+    <nav class="topnav" aria-label="About">
+  <a class="brand" href="#top">Oséias D. de Farias</a>
+  <ol>
+    <li><a href="#about"><b>01</b> about</a></li>
+    <li><a href="#research"><b>02</b> research</a></li>
+    <li><a href="#publications"><b>03</b> publications</a></li>
+    <li><a href="#software"><b>04</b> software</a></li>
+    <li><a href="#education"><b>05</b> education</a></li>
+    <li><a href="#contact"><b>06</b> contact</a></li>
+  </ol>
+  <a class="lang" href="/research/pt/" hreflang="pt" title="Ver em português">PT</a>
+</nav>
 
-// add the home and posts menu items
-ninja.data = [{
-    id: "nav-about",
-    title: "about",
-    section: "Navigation",
-    handler: () => {
-      window.location.href = "/research/";
-    },
-  },{id: "nav-publications",
-          title: "publications",
-          description: "Publications in reverse chronological order. Titles stay in their original language.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/publications/";
-          },
-        },{id: "nav-research",
-          title: "research",
-          description: "Research areas and related work.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/areas/";
-          },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Open source projects connected to my research.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/repositories/";
-          },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "Education, research experience and publications.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/research/cv/";
-          },
-        },{id: "projects-artificial-antifragility-in-control-systems",
-          title: 'Artificial antifragility in control systems',
-          description: "Control systems designed to improve under stress, not only to withstand it.",
-          section: "Projects",handler: () => {
-              window.location.href = "/research/areas/antifragility/";
-            },},{id: "projects-multi-agent-supervision-and-fault-detection",
-          title: 'Multi-agent supervision and fault detection',
-          description: "Software agents that monitor a plant, detect anomalies and reconfigure its controller.",
-          section: "Projects",handler: () => {
-              window.location.href = "/research/areas/multi-agent-supervision/";
-            },},{id: "projects-predictive-control-and-online-identification",
-          title: 'Predictive control and online identification',
-          description: "Finite control set predictive control with models identified online.",
-          section: "Projects",handler: () => {
-              window.location.href = "/research/areas/predictive-control/";
-            },},{id: "projects-deep-reinforcement-learning-for-power-electronics",
-          title: 'Deep reinforcement learning for power electronics',
-          description: "Deep RL as a control approach for power electronic converters.",
-          section: "Projects",handler: () => {
-              window.location.href = "/research/areas/deep-reinforcement-learning/";
-            },},{id: "projects-digital-twins-and-virtual-labs-for-engineering-education",
-          title: 'Digital twins and virtual labs for engineering education',
-          description: "A low-cost physical aeropendulum and a digital twin for teaching control.",
-          section: "Projects",handler: () => {
-              window.location.href = "/research/areas/digital-twins/";
-            },},{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%6F%73%65%69%61%73.%66%61%72%69%61%73@%75%66%61%62%63.%65%64%75.%62%72", "_blank");
-        },
-      },{
-        id: 'social-orcid',
-        title: 'ORCID',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://orcid.org/0009-0005-4960-0271", "_blank");
-        },
-      },{
-        id: 'social-github',
-        title: 'GitHub',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://github.com/Oseiasdfarias", "_blank");
-        },
-      },{
-        id: 'social-linkedin',
-        title: 'LinkedIn',
-        section: 'Socials',
-        handler: () => {
-          window.open("https://www.linkedin.com/in/oseiasfarias", "_blank");
-        },
-      },{
-      id: 'light-theme',
-      title: 'Change theme to light',
-      description: 'Change the theme of the site to Light',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("light");
-      },
-    },
-    {
-      id: 'dark-theme',
-      title: 'Change theme to dark',
-      description: 'Change the theme of the site to Dark',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("dark");
-      },
-    },
-    {
-      id: 'system-theme',
-      title: 'Use system default theme',
-      description: 'Change the theme of the site to System Default',
-      section: 'Theme',
-      handler: () => {
-        setThemeSetting("system");
-      },
-    },];
+<main id="top">
+  <section id="about" class="intro" aria-labelledby="hero-name">
+  <div class="hero">
+    <img src="/research/assets/img/oseias-farias-temple.jpg" alt="Portrait of Oséias D. de Farias" width="1079" height="1080">
+    <div class="t">
+      <div class="t-in">
+        <p class="kicker mono">// control · power electronics · agentic AI</p>
+        <h1 id="hero-name">Oséias D. de Farias</h1>
+        <p class="subtitle">M.Sc. student in Electrical and Information Engineering (UFABC) and Applied Computing (UFPA)</p>
+        <p class="lead-in">I work on antifragile control: control systems that detect faults and reconfigure themselves, with a focus on the safe adaptation of controllers proposed by LLM-based agents.</p>
+        <ul class="hero-facts">
+          <li><span class="k">UFABC</span><span class="w" aria-hidden="true"></span><span class="v">M.Sc. Electrical and Information Engineering</span></li>
+          <li><span class="k">UFPA</span><span class="w" aria-hidden="true"></span><span class="v">M.Sc. Applied Computing</span></li>
+          <li><span class="k">AFOSR</span><span class="w" aria-hidden="true"></span><span class="v">Artificial Anti-fragility project · FUNDEP scholar</span></li>
+        </ul>
+        <p class="buttons">
+          <a class="blk" href="http://lattes.cnpq.br/2199717385351494">CV</a>
 
-</script> <script src="/research/assets/al_search/js/shortcut-key.js"></script> </body> </html>
+          <a class="blk" href="https://scholar.google.com/citations?user=3fN8JdcAAAAJ">Scholar</a>
+
+          <a class="blk" href="https://orcid.org/0009-0005-4960-0271">ORCID</a>
+
+        </p>
+      </div>
+      <a class="scroll mono" href="#about-more" aria-label="scroll">▾ scroll</a>
+    </div>
+  </div>
+  <div class="sec about-more" id="about-more">
+    <header class="sh"><span class="port">01</span><span class="wire" aria-hidden="true"></span><h2>About</h2></header>
+
+    <div class="cols">
+      <p>At UFABC I am a FUNDEP research scholar in the Artificial Anti-fragility project, a partnership with the U.S. Air Force Office of Scientific Research (AFOSR), working on multi-agent supervision, fault detection and Hardware-in-the-Loop validation. At UFPA I study model predictive control and deep reinforcement learning for power electronics.</p>
+      <p>I maintain Synapsys, an open-source Python framework for control and machine learning with MIL/SIL/HIL simulation. My engineering work is in my <a href="https://oseiasdfarias.github.io/">portfolio</a>.</p>
+    </div>
+  </div>
+</section>
+
+  <section class="sec" id="research">
+  <header class="sh"><span class="port">02</span><span class="wire" aria-hidden="true"></span><h2>Research</h2></header>
+
+  <p class="lead">My research reads as a closed loop. Select a block to see what I work on there.</p>
+  <div class="diagram" data-diagram>
+    <svg viewBox="0 0 930 285" role="group" aria-label="Research">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#18181b"/></marker>
+        <filter id="sd" x="-5%" y="-5%" width="115%" height="125%"><feDropShadow dx="3" dy="3" stdDeviation="0" flood-opacity=".18"/></filter>
+      </defs>
+      <!-- signals -->
+      <text class="sig" x="8" y="154">r(t)</text>
+      <path class="wire" d="M40 150 H84" marker-end="url(#ar)"/>
+      <circle cx="100" cy="150" r="14" fill="#fff" stroke="#18181b" stroke-width="1.5"/>
+      <text class="sig" x="100" y="155" text-anchor="middle">Σ</text>
+      <text class="sig" x="78" y="138">+</text><text class="sig" x="112" y="178">−</text>
+      <path class="wire" d="M114 150 H168" marker-end="url(#ar)"/>
+      <path class="wire" d="M352 150 H468" marker-end="url(#ar)"/>
+      <text class="sig" x="418" y="142">u(t)</text>
+      <path class="wire dash" d="M260 77 V123" marker-end="url(#ar)" stroke="#4d7c0f"/>
+      <path class="wire dash" d="M560 71 V123" marker-end="url(#ar)"/>
+      <path class="wire" d="M652 150 H880" marker-end="url(#ar)"/>
+      <text class="sig" x="888" y="154">y(t)</text>
+      <circle cx="710" cy="150" r="3.5" fill="#18181b"/>
+      <circle cx="785" cy="150" r="3.5" fill="#18181b"/>
+      <path class="wire" d="M785 150 V79" marker-end="url(#ar)"/>
+      <path class="wire" d="M710 150 V240 H654" marker-end="url(#ar)"/>
+      <path class="wire" d="M468 240 H100 V166" marker-end="url(#ar)"/>
+      <circle cx="400" cy="240" r="3.5" fill="#18181b"/>
+      <path class="wire dash" d="M400 240 V50 H354" marker-end="url(#ar)"/>
+      <!-- blocks -->
+      <g class="node" id="node-agentic" tabindex="0" role="button" aria-controls="panel-agentic" aria-expanded="false" aria-label="Agentic AI: LLM agents · supervision">
+  <rect x="170" y="25" width="180" height="50" filter="url(#sd)"/>
+  <text class="ttl" x="260" y="46" text-anchor="middle">Agentic AI</text>
+  <text class="tag" x="260" y="63" text-anchor="middle">LLM agents · supervision</text>
+</g>
+
+      <g class="node" id="node-control" tabindex="0" role="button" aria-controls="panel-control" aria-expanded="false" aria-label="MPC · Deep RL: antifragile control">
+  <rect x="170" y="125" width="180" height="50" filter="url(#sd)"/>
+  <text class="ttl" x="260" y="146" text-anchor="middle">MPC · Deep RL</text>
+  <text class="tag" x="260" y="163" text-anchor="middle">antifragile control</text>
+</g>
+
+      <g class="node" id="node-fault" tabindex="0" role="button" aria-controls="panel-fault" aria-expanded="false" aria-label="Fault f(t): stressors">
+  <rect x="500" y="25" width="120" height="44" filter="url(#sd)"/>
+  <text class="ttl" x="560" y="46" text-anchor="middle">Fault f(t)</text>
+  <text class="tag" x="560" y="63" text-anchor="middle">stressors</text>
+</g>
+
+      <g class="node" id="node-plant" tabindex="0" role="button" aria-controls="panel-plant" aria-expanded="false" aria-label="Power converter: buck · 3φ inverter">
+  <rect x="470" y="125" width="180" height="50" filter="url(#sd)"/>
+  <text class="ttl" x="560" y="146" text-anchor="middle">Power converter</text>
+  <text class="tag" x="560" y="163" text-anchor="middle">buck · 3φ inverter</text>
+</g>
+
+      <g class="node" id="node-fdi" tabindex="0" role="button" aria-controls="panel-fdi" aria-expanded="false" aria-label="Online ID · FDI: ARX · RLS · EKF/UKF · CUSUM">
+  <rect x="470" y="215" width="180" height="50" filter="url(#sd)"/>
+  <text class="ttl" x="560" y="236" text-anchor="middle">Online ID · FDI</text>
+  <text class="tag" x="560" y="253" text-anchor="middle">ARX · RLS · EKF/UKF · CUSUM</text>
+</g>
+
+      <g class="node dashed" id="node-twin" tabindex="0" role="button" aria-controls="panel-twin" aria-expanded="false" aria-label="Digital twin · HIL: virtual labs · FPGA/FPAA">
+  <rect x="680" y="27" width="210" height="50" filter="url(#sd)" stroke-dasharray="5 3"/>
+  <text class="ttl" x="785" y="48" text-anchor="middle">Digital twin · HIL</text>
+  <text class="tag" x="785" y="65" text-anchor="middle">virtual labs · FPGA/FPAA</text>
+</g>
+
+      <text class="hint" x="8" y="280">▸ select a block</text>
+    </svg>
+  </div>
+  <div class="panels panelbox" aria-live="polite">
+    <div class="panel" id="panel-agentic" role="region" aria-label="Agentic AI">
+      <h3>Agentic AI</h3><span class="tag">LLM agents · supervision</span>
+      <p>Supervisors built from LLM agents (CrewAI) run a perception–reasoning–action cycle and propose controller reconfigurations that are checked before they reach the plant.</p>
+    </div>
+    <div class="panel" id="panel-control" role="region" aria-label="MPC · Deep RL" hidden>
+      <h3>MPC · Deep RL</h3><span class="tag">antifragile control</span>
+      <p>Finite-control-set MPC and model-free deep reinforcement learning for converters and inverters, aiming at controllers that improve under stress.</p>
+    </div>
+    <div class="panel" id="panel-plant" role="region" aria-label="Power converter" hidden>
+      <h3>Power converter</h3><span class="tag">buck · 3φ inverter</span>
+      <p>The plants under study: a DC–DC buck converter and a grid-connected three-phase inverter.</p>
+    </div>
+    <div class="panel" id="panel-fault" role="region" aria-label="Fault f(t)" hidden>
+      <h3>Fault f(t)</h3><span class="tag">stressors</span>
+      <p>Faults and parametric disturbances, treated as stressors the closed loop should learn from.</p>
+    </div>
+    <div class="panel" id="panel-fdi" role="region" aria-label="Online ID · FDI" hidden>
+      <h3>Online ID · FDI</h3><span class="tag">ARX · RLS · EKF/UKF · CUSUM</span>
+      <p>Online ARX identification via recursive least squares, and fault detection and isolation with extended/unscented Kalman filters and CUSUM.</p>
+    </div>
+    <div class="panel" id="panel-twin" role="region" aria-label="Digital twin · HIL" hidden>
+      <h3>Digital twin · HIL</h3><span class="tag">virtual labs · FPGA/FPAA</span>
+      <p>Digital twins and virtual labs for teaching, and Hardware-in-the-Loop validation on FPGA and FPAA.</p>
+    </div>
+  </div>
+  <ol class="research-list">
+    <li class="research-item"><span class="id">[1]</span><h3>Agentic AI</h3><span class="tag">LLM agents · supervision</span><p>Supervisors built from LLM agents (CrewAI) run a perception–reasoning–action cycle and propose controller reconfigurations that are checked before they reach the plant.</p></li>
+    <li class="research-item"><span class="id">[2]</span><h3>MPC · Deep RL</h3><span class="tag">antifragile control</span><p>Finite-control-set MPC and model-free deep reinforcement learning for converters and inverters, aiming at controllers that improve under stress.</p></li>
+    <li class="research-item"><span class="id">[3]</span><h3>Power converter</h3><span class="tag">buck · 3φ inverter</span><p>The plants under study: a DC–DC buck converter and a grid-connected three-phase inverter.</p></li>
+    <li class="research-item"><span class="id">[4]</span><h3>Fault f(t)</h3><span class="tag">stressors</span><p>Faults and parametric disturbances, treated as stressors the closed loop should learn from.</p></li>
+    <li class="research-item"><span class="id">[5]</span><h3>Online ID · FDI</h3><span class="tag">ARX · RLS · EKF/UKF · CUSUM</span><p>Online ARX identification via recursive least squares, and fault detection and isolation with extended/unscented Kalman filters and CUSUM.</p></li>
+    <li class="research-item"><span class="id">[6]</span><h3>Digital twin · HIL</h3><span class="tag">virtual labs · FPGA/FPAA</span><p>Digital twins and virtual labs for teaching, and Hardware-in-the-Loop validation on FPGA and FPAA.</p></li>
+  </ol>
+</section>
+
+  <section class="sec" id="publications">
+  <header class="sh"><span class="port">03</span><span class="wire" aria-hidden="true"></span><h2>Publications</h2></header>
+
+  <p class="lead">Titles stay in their original language.</p>
+  <div class="bib">
+    <h2 class="bibliography">2026</h2>
+<ol class="bibliography"><li><div class="pub" id="defarias2026testbed">
+  <strong class="me">O. D. de Farias</strong>, R. B. Teixeira. <em class="title">An Open ESP32-Based Aeropendulum Testbed: Delay-Aware ARX Identification, PID Control Assessment, and a Digital Shadow</em>. 2026. <span class="status">Preprint in preparation</span>
+</div>
+</li>
+<li><div class="pub" id="potts2026antifragile">
+  A. S. Potts, E. Estrada Martinez, J. C. Lescano, <strong class="me">O. D. Farias</strong>, J. Lyke. <em class="title">An Antifragile PID Control Applied to a Buck Converter</em>. 2026. <span class="status">Preprint in preparation</span>
+</div>
+</li>
+<li><div class="pub" id="defarias2026supervision">
+  <strong class="me">O. D. de Farias</strong>, E. Estrada Martínez, J. C. O. S. Lescano, A. S. Potts. <em class="title">Supervisão Adaptativa de Conversor Buck por Sistema Multiagente com Ciclo Percepção-Raciocínio-Ação e Reconfiguração Autônoma de Controladores</em>. <span class="venue">XXVI Congresso Brasileiro de Automática (CBA 2026)</span>, 2026. <span class="status">Accepted</span>
+</div>
+</li>
+<li><div class="pub" id="farias2026fcsmpc">
+  <strong class="me">O. D. Farias</strong>, R. B. Teixeira. <em class="title">FCS-MPC com ARX Adaptativo via RLS para Controle P-Q Robusto a Variações Paramétricas em Inversores Trifásicos Conectados à Rede</em>. <span class="venue">XXVI Congresso Brasileiro de Automática (CBA 2026)</span>, 2026. <span class="status">Accepted</span>
+</div>
+</li>
+<li><div class="pub" id="defarias2026book">
+  <strong class="me">O. D. de Farias</strong>, R. B. Teixeira. <em class="title">Controle de Sistemas Dinâmicos: Do aeropêndulo experimental ao gêmeo digital</em>. 2026. <span class="status">Draft</span>
+</div>
+</li></ol>
+<h2 class="bibliography">2023</h2>
+<ol class="bibliography"><li><div class="pub" id="defarias2023thesis">
+  <strong class="me">O. D. de Farias</strong>. <em class="title">Gêmeo Digital como ferramenta para um Laboratório Virtual de modelagem e controle de sistemas dinâmicos</em>. <span class="venue">BDM, Universidade Federal do Pará (UFPA)</span>, 2023. <span class="links"><a href="https://bdm.ufpa.br/handle/prefix/6944">record</a></span>
+</div>
+</li>
+<li><div class="pub" id="cota2023cobenge">
+  Y. de Oliveira Cota, <strong class="me">O. Dias de Farias</strong>, R. Barros Teixeira, R. Suzuki Bayma, et al. <em class="title">Explorando o potencial do Laboratório Virtual de Controle de Sistemas com VPython no ensino de Engenharia: Análise e perspectivas para o futuro</em>. <span class="venue">51º Congresso Brasileiro de Educação em Engenharia (COBENGE 2023), Rio de Janeiro</span>, 2023.
+</div>
+</li></ol>
+<h2 class="bibliography">2018</h2>
+<ol class="bibliography"><li><div class="pub" id="silva2018eneele">
+  L. A. da Silva, <strong class="me">O. D. de Farias</strong>, M. M. da Silva. <em class="title">Smart House - Automação Residencial com Arduíno</em>. <span class="venue">XIII Encontro Nacional dos Estudantes de Engenharia Elétrica (ENEELE), UFRPE-UACSA</span>, 2018.
+</div>
+</li></ol>
+  </div>
+  <h3 class="subhead">Reports and talks</h3>
+  <ul class="plain">
+    <li><span class="when">2023</span><em>Estudo de Objetos Astrofísicos Via Rádio Telescópio Caseiro</em>. PIBIC technical-scientific report, UFPA.</li>
+    <li><span class="when">2023</span><em>Como construir um Radiotelescópio</em>. Seminar, LACUT, UFPA Tucuruí.</li>
+  </ul>
+  <p class="after"><a class="blk" href="https://scholar.google.com/citations?user=3fN8JdcAAAAJ">Full list on Google Scholar</a>
+</p>
+</section>
+
+  <section class="sec" id="software">
+  <header class="sh"><span class="port">04</span><span class="wire" aria-hidden="true"></span><h2>Software</h2></header>
+
+  <div class="cards">
+    <article class="card">
+      <span class="when">2026</span>
+      <h3>Synapsys</h3>
+      <p>Python framework for modelling and real-time simulation of control systems and artificial intelligence, with MIL/SIL/HIL simulation.</p>
+      <div class="links"><a class="blk small" href="https://pypi.org/project/synapsys/">PyPI</a>
+<a class="blk small" href="https://github.com/synapsys-lab/synapsys">GitHub</a>
+
+      </div>
+    </article>
+    <article class="card">
+      <span class="when">2026</span>
+      <h3>animaflow</h3>
+      <p>Declarative, animated and programmable architecture diagrams and flowcharts in Python.</p>
+    </article>
+    <article class="card">
+      <span class="when">2023</span>
+      <h3>LabVirtual</h3>
+      <p>Virtual laboratory for control systems with VPython, with Raphael Teixeira and Yuri de Oliveira Cota.</p>
+    </article>
+    <article class="card">
+      <span class="when">2023</span>
+      <h3>Aeropendulum DAQ</h3>
+      <p>Data acquisition and real-time plotting system for an aeropendulum.</p>
+    </article>
+  </div>
+</section>
+
+  <section class="sec" id="education">
+  <header class="sh"><span class="port">05</span><span class="wire" aria-hidden="true"></span><h2>Education</h2></header>
+
+  <ol class="timeline">
+  <li>
+    <span class="when">2025 –</span>
+    <h3>M.Sc. in Electrical and Information Engineering</h3>
+    <span class="place">Federal University of ABC (UFABC)</span><p>Thesis: Artificial Antifragility. Advisor: Alain Segundo Potts. FUNDEP scholarship.</p>
+  </li>
+  <li>
+    <span class="when">2025 –</span>
+    <h3>Professional M.Sc. in Applied Computing</h3>
+    <span class="place">Federal University of Pará (UFPA)</span><p>Thesis: model-free reinforcement learning for adaptive predictive control of frequency inverters. Advisor: Raphael Barros Teixeira.</p>
+  </li>
+  <li>
+    <span class="when">2017 – 2024</span>
+    <h3>B.Sc. in Electrical Engineering</h3>
+    <span class="place">Federal University of Pará (UFPA), Tucuruí</span><p>Final project: prototype and digital twin for a virtual lab on modelling and control of dynamic systems (<a href="https://bdm.ufpa.br/handle/prefix/6944">BDM/UFPA</a>). Advisor: Raphael Barros Teixeira.</p>
+  </li>
+  <li>
+    <span class="when">2012 – 2016</span>
+    <h3>Electrical Technician</h3>
+    <span class="place">Federal Institute of Pará (IFPA), Tucuruí</span>
+  </li>
+</ol>
+
+  <h3 class="subhead">Research projects</h3>
+  <ol class="timeline">
+  <li>
+    <span class="when">2025 –</span>
+    <h3>Artificial Anti-fragility in Control Systems</h3>
+    <span class="place">UFABC & AFOSR · FUNDEP</span><p>Researcher (FUNDEP scholar). Antifragile control architectures that reconfigure controllers through AI agents and reconfigurable hardware (FPAA/FPGA).</p>
+  </li>
+  <li>
+    <span class="when">2022 – 2023</span>
+    <h3>Study of astrophysical objects via a DIY radio telescope</h3>
+    <span class="place">UFPA · LACUT</span><p>Undergraduate research scholarship (PIBIC).</p>
+  </li>
+</ol>
+
+  <h3 class="subhead">Awards and service</h3>
+  <ul class="plain">
+    <li><span class="when">2025</span>Examining committee, undergraduate final project in Electrical Engineering, UFPA (Francisco Rodrigo Costa da Silva).</li>
+    <li><span class="when">2019</span>Prototype contest, Arduino Day 2019, IFPA.</li>
+  </ul>
+</section>
+
+  <section class="sec" id="contact">
+  <header class="sh"><span class="port">06</span><span class="wire" aria-hidden="true"></span><h2>Contact</h2></header>
+
+  <div class="contact-grid">
+    <div class="panelbox">
+      <p>The best way to reach me is by email.</p>
+      <p><span class="mono">Email:</span>
+        <a class="email" href="mailto:%6F%73%65%69%61%73.%66%61%72%69%61%73@%75%66%61%62%63.%65%64%75.%62%72">oseias.farias [at] ufabc.edu.br</a></p>
+    </div>
+    <ul class="ids">
+      <li><span class="label">ORCID</span><a href="https://orcid.org/0009-0005-4960-0271">0009-0005-4960-0271</a></li>
+      <li><span class="label">ResearcherID</span><a href="https://www.webofscience.com/wos/author/record/OSH-1631-2025">OSH-1631-2025</a></li>
+      <li><span class="label">Lattes</span><a href="http://lattes.cnpq.br/2199717385351494">2199717385351494</a></li>
+      <li><span class="label">Google Scholar</span><a href="https://scholar.google.com/citations?user=3fN8JdcAAAAJ">3fN8JdcAAAAJ</a></li>
+      <li><span class="label">GitHub</span><a href="https://github.com/Oseiasdfarias">Oseiasdfarias</a></li>
+      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/oseiasfarias">oseiasfarias</a></li>
+      <li><span class="label">Portfolio</span><a href="https://oseiasdfarias.github.io/">oseiasdfarias.github.io</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <span>Oséias D. de Farias · 2026</span>
+  <span>Built with Jekyll. Hosted on GitHub Pages.</span>
+</footer>
+
+
+    <script src="/research/assets/js/site.js" defer></script>
+  </body>
+</html>
