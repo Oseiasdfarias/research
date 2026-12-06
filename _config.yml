@@ -32,7 +32,6 @@ scholar:
   query: "@*"
   group_by: year
   group_order: descending
-  bibliography_group_tag: h3
 
 include: [_pages]
 

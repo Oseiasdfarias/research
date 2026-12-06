@@ -70,5 +70,23 @@ has "$SITE/pt/index.html" 'Preprint em preparação'
 hasnt "$SITE/pt/index.html" '>Preprint in preparation<'
 has "$SITE/index.html" '>Preprint in preparation<'
 
+# --- Software, education, contact, footer ---------------------------------------------
+for r in $ROOTS; do
+  for s in Synapsys animaflow LabVirtual; do has "$r/index.html" "$s"; done
+  has "$r/index.html" 'pypi\.org/project/synapsys'; has "$r/index.html" 'github\.com/synapsys-lab/synapsys'
+  for s in 'Alain Segundo Potts' 'Raphael Barros Teixeira' 'IFPA' 'Arduino Day 2019' 'FUNDEP'; do has "$r/index.html" "$s"; done
+  has "$r/index.html" 'OSH-1631-2025'; has "$r/index.html" '2199717385351494'
+  hasnt "$r/index.html" 'oseias\.farias@ufabc\.edu\.br'
+  has "$r/index.html" 'mailto:'
+  hasnt "$r/index.html" 'Verzel|Otensor|Piracanjuba|Udemy'
+  has "$r/index.html" 'class="foot"'
+done
+has "$SITE/index.html" 'Researcher \(FUNDEP scholar\)'
+has "$SITE/pt/index.html" 'Pesquisador \(bolsista FUNDEP\)'
+
+# --- Hero fits the first screen ----------------------------------------------------------
+for r in $ROOTS; do has "$r/index.html" 'class="hero-facts"'; has "$r/index.html" 'class="sec about-more"'; done
+has "$SITE/assets/css/main.css" '100svh'
+
 [ "$fail" -eq 0 ] && echo "check-site: OK"
 exit "$fail"

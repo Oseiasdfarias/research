@@ -1,0 +1,10 @@
+<ol class="timeline">
+  {%- for i in include.items %}
+  <li>
+    <span class="when">{{ i.period }}</span>
+    <h3>{{ i.title }}</h3>
+    <span class="place">{{ i.place }}</span>
+    {%- if i.detail != "" %}<p>{{ i.detail }}</p>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>

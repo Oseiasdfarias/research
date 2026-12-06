@@ -17,8 +17,13 @@ hero:
   photo_alt: Foto de Oséias D. de Farias
   kicker: "// controle · eletrônica de potência · IA agêntica"
   subtitle: Mestrando em Engenharia Elétrica e de Informação (UFABC) e em Computação Aplicada (UFPA)
+  lead: Trabalho com controle antifrágil, ou seja, sistemas de controle que detectam falhas e se reconfiguram sozinhos, com foco na adaptação segura de controladores propostos por agentes baseados em LLMs.
+  facts:
+    - { k: UFABC, v: Mestrado em Engenharia Elétrica e de Informação }
+    - { k: UFPA, v: Mestrado em Computação Aplicada }
+    - { k: AFOSR, v: Projeto Artificial Anti-fragility · bolsista FUNDEP }
+  scroll: role
   bio:
-    - Trabalho com controle antifrágil, ou seja, sistemas de controle que detectam falhas e se reconfiguram sozinhos, com foco na adaptação segura de controladores propostos por agentes baseados em LLMs.
     - Na UFABC, sou pesquisador bolsista (FUNDEP) no projeto Artificial Anti-fragility, uma parceria com o Air Force Office of Scientific Research (AFOSR, EUA), e trabalho com supervisão multiagente, detecção de falhas e validação Hardware-in-the-Loop. Na UFPA, estudo controle preditivo e aprendizado por reforço profundo para eletrônica de potência.
     - Mantenho o Synapsys, um framework Python de código aberto para controle e aprendizado de máquina com simulação MIL/SIL/HIL. Meus trabalhos de engenharia estão no meu <a href="https://oseiasdfarias.github.io/">portfólio</a>.
   buttons:

@@ -17,8 +17,13 @@ hero:
   photo_alt: Portrait of Oséias D. de Farias
   kicker: "// control · power electronics · agentic AI"
   subtitle: M.Sc. student in Electrical and Information Engineering (UFABC) and Applied Computing (UFPA)
+  lead: "I work on antifragile control: control systems that detect faults and reconfigure themselves, with a focus on the safe adaptation of controllers proposed by LLM-based agents."
+  facts:
+    - { k: UFABC, v: M.Sc. Electrical and Information Engineering }
+    - { k: UFPA, v: M.Sc. Applied Computing }
+    - { k: AFOSR, v: Artificial Anti-fragility project · FUNDEP scholar }
+  scroll: scroll
   bio:
-    - "I work on antifragile control: control systems that detect faults and reconfigure themselves, with a focus on the safe adaptation of controllers proposed by LLM-based agents."
     - At UFABC I am a FUNDEP research scholar in the Artificial Anti-fragility project, a partnership with the U.S. Air Force Office of Scientific Research (AFOSR), working on multi-agent supervision, fault detection and Hardware-in-the-Loop validation. At UFPA I study model predictive control and deep reinforcement learning for power electronics.
     - I maintain Synapsys, an open-source Python framework for control and machine learning with MIL/SIL/HIL simulation. My engineering work is in my <a href="https://oseiasdfarias.github.io/">portfolio</a>.
   buttons:
