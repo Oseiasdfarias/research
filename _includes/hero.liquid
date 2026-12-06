@@ -1,0 +1,17 @@
+<section class="hero" id="about" aria-labelledby="hero-name">
+  <img src="{{ site.data.profile.photo | relative_url }}" alt="{{ t.hero.photo_alt }}" width="600" height="760">
+  <div class="t">
+    <p class="kicker mono">{{ t.hero.kicker }}</p>
+    <h1 id="hero-name">{{ site.data.profile.name }}</h1>
+    <p class="subtitle">{{ t.hero.subtitle }}</p>
+    {%- for p in t.hero.bio %}
+    <p>{{ p }}</p>
+    {%- endfor %}
+    <p class="buttons">
+      {%- for b in t.hero.buttons %}
+      {%- assign url = site.data.profile.links[b.link] %}
+      {% include block-button.liquid label=b.label url=url %}
+      {%- endfor %}
+    </p>
+  </div>
+</section>

@@ -1,0 +1,143 @@
+# English text of the home page. Keys must match _data/content/pt.yml.
+nav:
+  - { id: about, label: about }
+  - { id: research, label: research }
+  - { id: publications, label: publications }
+  - { id: software, label: software }
+  - { id: education, label: education }
+  - { id: contact, label: contact }
+
+lang_switch:
+  label: PT
+  title: Ver em português
+  href: /pt/
+
+hero:
+  title: About
+  photo_alt: Portrait of Oséias D. de Farias
+  kicker: "// control · power electronics · agentic AI"
+  subtitle: M.Sc. student in Electrical and Information Engineering (UFABC) and Applied Computing (UFPA)
+  bio:
+    - "I work on antifragile control: control systems that detect faults and reconfigure themselves, with a focus on the safe adaptation of controllers proposed by LLM-based agents."
+    - At UFABC I am a FUNDEP research scholar in the Artificial Anti-fragility project, a partnership with the U.S. Air Force Office of Scientific Research (AFOSR), working on multi-agent supervision, fault detection and Hardware-in-the-Loop validation. At UFPA I study model predictive control and deep reinforcement learning for power electronics.
+    - I maintain Synapsys, an open-source Python framework for control and machine learning with MIL/SIL/HIL simulation. My engineering work is in my <a href="https://oseiasdfarias.github.io/">portfolio</a>.
+  buttons:
+    - { label: CV, link: lattes }
+    - { label: Scholar, link: scholar }
+    - { label: ORCID, link: orcid }
+
+research:
+  title: Research
+  intro: My research reads as a closed loop. Select a block to see what I work on there.
+  hint: select a block
+  blocks:
+    - id: agentic
+      title: Agentic AI
+      tag: LLM agents · supervision
+      text: Supervisors built from LLM agents (CrewAI) run a perception–reasoning–action cycle and propose controller reconfigurations that are checked before they reach the plant.
+    - id: control
+      title: MPC · Deep RL
+      tag: antifragile control
+      text: Finite-control-set MPC and model-free deep reinforcement learning for converters and inverters, aiming at controllers that improve under stress.
+    - id: plant
+      title: Power converter
+      tag: buck · 3φ inverter
+      text: "The plants under study: a DC–DC buck converter and a grid-connected three-phase inverter."
+    - id: fault
+      title: Fault f(t)
+      tag: stressors
+      text: Faults and parametric disturbances, treated as stressors the closed loop should learn from.
+    - id: fdi
+      title: Online ID · FDI
+      tag: ARX · RLS · EKF/UKF · CUSUM
+      text: Online ARX identification via recursive least squares, and fault detection and isolation with extended/unscented Kalman filters and CUSUM.
+    - id: twin
+      title: Digital twin · HIL
+      tag: virtual labs · FPGA/FPAA
+      text: Digital twins and virtual labs for teaching, and Hardware-in-the-Loop validation on FPGA and FPAA.
+
+publications:
+  title: Publications
+  intro: Titles stay in their original language.
+  status:
+    Accepted: Accepted
+    Preprint in preparation: Preprint in preparation
+    Draft: Draft
+  link_label: record
+  other_title: Reports and talks
+  other:
+    - { year: "2023", text: "<em>Estudo de Objetos Astrofísicos Via Rádio Telescópio Caseiro</em>. PIBIC technical-scientific report, UFPA." }
+    - { year: "2023", text: "<em>Como construir um Radiotelescópio</em>. Seminar, LACUT, UFPA Tucuruí." }
+  scholar_label: Full list on Google Scholar
+
+software:
+  title: Software
+  items:
+    - name: Synapsys
+      year: "2026"
+      text: Python framework for modelling and real-time simulation of control systems and artificial intelligence, with MIL/SIL/HIL simulation.
+      links:
+        - { label: PyPI, url: "https://pypi.org/project/synapsys/" }
+        - { label: GitHub, url: "https://github.com/synapsys-lab/synapsys" }
+    - name: animaflow
+      year: "2026"
+      text: Declarative, animated and programmable architecture diagrams and flowcharts in Python.
+      links: []
+    - name: LabVirtual
+      year: "2023"
+      text: Virtual laboratory for control systems with VPython, with Raphael Teixeira and Yuri de Oliveira Cota.
+      links: []
+    - name: Aeropendulum DAQ
+      year: "2023"
+      text: Data acquisition and real-time plotting system for an aeropendulum.
+      links: []
+
+education:
+  title: Education
+  degrees:
+    - period: 2025 –
+      title: M.Sc. in Electrical and Information Engineering
+      place: Federal University of ABC (UFABC)
+      detail: "Thesis: Artificial Antifragility. Advisor: Alain Segundo Potts. FUNDEP scholarship."
+    - period: 2025 –
+      title: Professional M.Sc. in Applied Computing
+      place: Federal University of Pará (UFPA)
+      detail: "Thesis: model-free reinforcement learning for adaptive predictive control of frequency inverters. Advisor: Raphael Barros Teixeira."
+    - period: 2017 – 2024
+      title: B.Sc. in Electrical Engineering
+      place: Federal University of Pará (UFPA), Tucuruí
+      detail: 'Final project: prototype and digital twin for a virtual lab on modelling and control of dynamic systems (<a href="https://bdm.ufpa.br/handle/prefix/6944">BDM/UFPA</a>). Advisor: Raphael Barros Teixeira.'
+    - period: 2012 – 2016
+      title: Electrical Technician
+      place: Federal Institute of Pará (IFPA), Tucuruí
+      detail: ""
+  projects_title: Research projects
+  projects:
+    - period: 2025 –
+      title: Artificial Anti-fragility in Control Systems
+      place: UFABC & AFOSR · FUNDEP
+      detail: Researcher (FUNDEP scholar). Antifragile control architectures that reconfigure controllers through AI agents and reconfigurable hardware (FPAA/FPGA).
+    - period: 2022 – 2023
+      title: Study of astrophysical objects via a DIY radio telescope
+      place: UFPA · LACUT
+      detail: Undergraduate research scholarship (PIBIC).
+  other_title: Awards and service
+  other:
+    - { period: "2025", text: "Examining committee, undergraduate final project in Electrical Engineering, UFPA (Francisco Rodrigo Costa da Silva)." }
+    - { period: "2019", text: "Prototype contest, Arduino Day 2019, IFPA." }
+
+contact:
+  title: Contact
+  text: The best way to reach me is by email.
+  email_label: Email
+  links:
+    - { label: ORCID, value: 0009-0005-4960-0271, link: orcid }
+    - { label: ResearcherID, value: OSH-1631-2025, link: researcherid }
+    - { label: Lattes, value: "2199717385351494", link: lattes }
+    - { label: Google Scholar, value: 3fN8JdcAAAAJ, link: scholar }
+    - { label: GitHub, value: Oseiasdfarias, link: github }
+    - { label: LinkedIn, value: oseiasfarias, link: linkedin }
+    - { label: Portfolio, value: oseiasdfarias.github.io, link: portfolio }
+
+footer:
+  text: Built with Jekyll. Hosted on GitHub Pages.

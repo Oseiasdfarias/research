@@ -1,4 +1,8 @@
 ---
 layout: default
 ---
-<main id="top"></main>
+{%- assign t = site.data.content[site.active_lang] -%}
+{% include nav.liquid %}
+<main id="top">
+  {% include hero.liquid %}
+</main>
