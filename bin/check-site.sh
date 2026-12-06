@@ -44,5 +44,17 @@ hasnt "$SITE/pt/index.html" 'M\.Sc\. student'
 need "$SITE/assets/fonts/space-grotesk-latin-700.woff2"
 for r in $ROOTS; do hasnt "$r/index.html" '=&gt;|"=>"|\{&quot;'; done   # YAML string parsed as a hash
 
+# --- Research diagram -----------------------------------------------------------
+for r in $ROOTS; do
+  for id in agentic control plant fault fdi twin; do
+    has "$r/index.html" "id=\"node-$id\"[^>]*tabindex=\"0\""
+    has "$r/index.html" "id=\"panel-$id\""
+  done
+  [ "$(grep -o '<li class="research-item' "$r/index.html" | wc -l)" -eq 6 ] || fail "research list in $r"
+  has "$r/index.html" 'CrewAI'; has "$r/index.html" 'CUSUM'; has "$r/index.html" 'FPAA'
+done
+has "$SITE/pt/index.html" 'id="panel-plant"'
+has "$SITE/pt/index.html" 'Conversor de potência'
+
 [ "$fail" -eq 0 ] && echo "check-site: OK"
 exit "$fail"

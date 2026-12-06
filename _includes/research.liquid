@@ -1,0 +1,53 @@
+<section class="sec" id="research">
+  {% include section-heading.liquid num="02" title=t.research.title %}
+  <p class="lead">{{ t.research.intro }}</p>
+  <div class="diagram" data-diagram>
+    <svg viewBox="0 0 930 285" role="group" aria-label="{{ t.research.title }}">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#18181b"/></marker>
+        <filter id="sd" x="-5%" y="-5%" width="115%" height="125%"><feDropShadow dx="3" dy="3" stdDeviation="0" flood-opacity=".18"/></filter>
+      </defs>
+      <!-- signals -->
+      <text class="sig" x="8" y="154">r(t)</text>
+      <path class="wire" d="M40 150 H84" marker-end="url(#ar)"/>
+      <circle cx="100" cy="150" r="14" fill="#fff" stroke="#18181b" stroke-width="1.5"/>
+      <text class="sig" x="100" y="155" text-anchor="middle">Σ</text>
+      <text class="sig" x="78" y="138">+</text><text class="sig" x="112" y="178">−</text>
+      <path class="wire" d="M114 150 H168" marker-end="url(#ar)"/>
+      <path class="wire" d="M352 150 H468" marker-end="url(#ar)"/>
+      <text class="sig" x="418" y="142">u(t)</text>
+      <path class="wire dash" d="M260 77 V123" marker-end="url(#ar)" stroke="#4d7c0f"/>
+      <path class="wire dash" d="M560 71 V123" marker-end="url(#ar)"/>
+      <path class="wire" d="M652 150 H880" marker-end="url(#ar)"/>
+      <text class="sig" x="888" y="154">y(t)</text>
+      <circle cx="710" cy="150" r="3.5" fill="#18181b"/>
+      <circle cx="785" cy="150" r="3.5" fill="#18181b"/>
+      <path class="wire" d="M785 150 V79" marker-end="url(#ar)"/>
+      <path class="wire" d="M710 150 V240 H654" marker-end="url(#ar)"/>
+      <path class="wire" d="M468 240 H100 V166" marker-end="url(#ar)"/>
+      <circle cx="400" cy="240" r="3.5" fill="#18181b"/>
+      <path class="wire dash" d="M400 240 V50 H354" marker-end="url(#ar)"/>
+      <!-- blocks -->
+      {% include diagram-node.liquid id="agentic" x=170 y=25 w=180 h=50 %}
+      {% include diagram-node.liquid id="control" x=170 y=125 w=180 h=50 %}
+      {% include diagram-node.liquid id="fault" x=500 y=25 w=120 h=44 %}
+      {% include diagram-node.liquid id="plant" x=470 y=125 w=180 h=50 %}
+      {% include diagram-node.liquid id="fdi" x=470 y=215 w=180 h=50 %}
+      {% include diagram-node.liquid id="twin" x=680 y=27 w=210 h=50 dash=true %}
+      <text class="hint" x="8" y="280">▸ {{ t.research.hint }}</text>
+    </svg>
+  </div>
+  <div class="panels panelbox" aria-live="polite">
+    {%- for b in t.research.blocks %}
+    <div class="panel" id="panel-{{ b.id }}" role="region" aria-label="{{ b.title }}"{% unless forloop.first %} hidden{% endunless %}>
+      <h3>{{ b.title }}</h3><span class="tag">{{ b.tag }}</span>
+      <p>{{ b.text }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+  <ol class="research-list">
+    {%- for b in t.research.blocks %}
+    <li class="research-item"><span class="id">[{{ forloop.index }}]</span><h3>{{ b.title }}</h3><span class="tag">{{ b.tag }}</span><p>{{ b.text }}</p></li>
+    {%- endfor %}
+  </ol>
+</section>
