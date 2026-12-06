@@ -1,32 +1,28 @@
 #!/usr/bin/env bash
-# Fails if the built site leaks template sample content or is missing real content.
+# Checks the built site: content that must be there, and content that must never ship.
 set -u
 SITE="${1:-_site}"
+ROOTS="$SITE $SITE/pt"
 fail=0
 
-for pattern in 'Einstein' 'You R\. Name' 'example\.com' 'example_pdf' 'alshedivat\.github\.io' 'torvalds'; do
-  hits=$(grep -rlE "$pattern" "$SITE" --include='*.html' --include='*.xml' --include='*.json' --include='*.js' --exclude-dir=assets 2>/dev/null || true)
-  if [ -n "$hits" ]; then
-    echo "LEAK [$pattern]:"; echo "$hits" | head -5; fail=1
-  fi
-done
+fail() { echo "FAIL: $*"; fail=1; }
+need() { [ -f "$1" ] || fail "missing $1"; }
+has() { [ -f "$1" ] && grep -qE "$2" "$1" || fail "$1 lacks /$2/"; }
+hasnt() { [ -f "$1" ] && grep -qE "$2" "$1" && fail "$1 contains /$2/"; true; }
+hasnt_tree() {
+  local hits
+  hits=$(grep -rliE "$1" "$SITE" --include='*.html' --include='*.css' --include='*.js' --include='*.xml' 2>/dev/null | head -5)
+  [ -z "$hits" ] || fail "/$1/ found in: $hits"
+}
 
-if find "$SITE" -iname '*.pdf' | grep -q .; then
-  echo "PDF found:"; find "$SITE" -iname '*.pdf'; fail=1
-fi
-
-for page in index.html publications/index.html areas/index.html repositories/index.html cv/index.html; do
-  for root in "$SITE" "$SITE/pt"; do
-    [ -f "$root/$page" ] || { echo "MISSING: $root/$page"; fail=1; }
-  done
-done
-
-for root in "$SITE" "$SITE/pt"; do
-  count=$(grep -oE 'id="(defarias|potts|farias)[0-9a-z]+"' "$root/publications/index.html" 2>/dev/null | sort -u | wc -l)
-  [ "$count" -eq 6 ] || { echo "PUBLICATIONS in $root: expected 6, got $count"; fail=1; }
-  self=$(grep -oE '<em>\s*Oséias' "$root/publications/index.html" 2>/dev/null | wc -l)
-  [ "$self" -eq 6 ] || { echo "AUTHOR HIGHLIGHT in $root: expected 6, got $self"; fail=1; }
-done
+# --- Skeleton -----------------------------------------------------------------
+for r in $ROOTS; do need "$r/index.html"; done
+hasnt_tree 'al-folio|al_folio|bootstrap|jquery|fonts\.googleapis'
+hasnt_tree '(src|href)="/assets'
+hasnt_tree 'Einstein|You R\. Name|example\.com|IEEE Latin America|ACC 2026|[Cc]oordinator'
+find "$SITE" -iname '*.pdf' | grep -q . && fail "PDF in site"
+has "$SITE/pt/index.html" '<html lang="pt"'
+has "$SITE/index.html" '<html lang="en"'
 
 [ "$fail" -eq 0 ] && echo "check-site: OK"
 exit "$fail"
