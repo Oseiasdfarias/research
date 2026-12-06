@@ -1,0 +1,14 @@
+<section class="sec" id="publications">
+  {% include section-heading.liquid num="03" title=t.publications.title %}
+  <p class="lead">{{ t.publications.intro }}</p>
+  <div class="bib">
+    {% bibliography --group_by year %}
+  </div>
+  <h3 class="subhead">{{ t.publications.other_title }}</h3>
+  <ul class="plain">
+    {%- for o in t.publications.other %}
+    <li><span class="when">{{ o.year }}</span>{{ o.text }}</li>
+    {%- endfor %}
+  </ul>
+  <p class="after">{% include block-button.liquid label=t.publications.scholar_label url=site.data.profile.links.scholar %}</p>
+</section>

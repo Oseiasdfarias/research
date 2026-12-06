@@ -108,9 +108,9 @@ h1, h2, h3, h4 { line-height: 1.15; letter-spacing: -0.01em; }
 .research-item p { margin: 6px 0 0; font-size: 14px; }
 
 /* ---- Publications ---------------------------------------------------------- */
-.pubyear { font: 500 13px var(--mono); color: var(--green); margin: 28px auto 10px; }
-.pubyear:first-of-type { margin-top: 0; }
-.publist { list-style: none; padding: 0; margin: 0 auto; }
+.bib h3 { font: 500 13px var(--mono); color: var(--green); margin: 28px 0 10px; }
+.bib h3:first-child { margin-top: 0; }
+.bib ol { list-style: none; padding: 0; margin: 0; }
 .pub { margin: 0 0 12px; padding: 10px 14px; border-left: 3px solid var(--lime); background: rgba(255, 255, 255, 0.9); font-size: 15px; }
 .pub .title { font-style: normal; font-weight: 500; }
 .pub .venue { color: var(--grey); }

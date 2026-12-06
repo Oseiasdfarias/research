@@ -56,5 +56,19 @@ done
 has "$SITE/pt/index.html" 'id="panel-plant"'
 has "$SITE/pt/index.html" 'Conversor de potência'
 
+# --- Publications -----------------------------------------------------------------
+for r in $ROOTS; do
+  [ "$(grep -o '<div class="pub" id=' "$r/index.html" | wc -l)" -eq 8 ] || fail "8 publications in $r"
+  [ "$(grep -o '<strong class="me">' "$r/index.html" | wc -l)" -eq 8 ] || fail "8 author highlights in $r"
+  has "$r/index.html" 'id="cota2023cobenge"'; has "$r/index.html" 'et al\.'
+  has "$r/index.html" 'id="silva2018eneele"'
+  has "$r/index.html" 'bdm\.ufpa\.br/handle/prefix/6944'
+  has "$r/index.html" 'Radiotelesc'
+  hasnt "$r/index.html" 'et al\.\.|[A-Z]\.[A-Z]\. [A-Z][a-z]+(,|</strong>)'; has "$r/index.html" 'O\. D\. Farias'; hasnt "$r/index.html" ' [a-z]\. [A-Z]\. [A-Z][a-z]+,'
+done
+has "$SITE/pt/index.html" 'Preprint em preparação'
+hasnt "$SITE/pt/index.html" '>Preprint in preparation<'
+has "$SITE/index.html" '>Preprint in preparation<'
+
 [ "$fail" -eq 0 ] && echo "check-site: OK"
 exit "$fail"
