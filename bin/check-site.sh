@@ -88,5 +88,11 @@ has "$SITE/pt/index.html" 'Pesquisador \(bolsista FUNDEP\)'
 for r in $ROOTS; do has "$r/index.html" 'class="hero-facts"'; has "$r/index.html" 'class="sec about-more"'; done
 has "$SITE/assets/css/main.css" '100svh'
 
+# --- Old al-folio addresses redirect to home anchors ---------------------------------------
+for p in publications cv repositories areas areas/antifragility areas/multi-agent-supervision areas/predictive-control areas/deep-reinforcement-learning areas/digital-twins; do
+  has "$SITE/$p/index.html" 'http-equiv="refresh" content="0; url=/research/#'
+  has "$SITE/pt/$p/index.html" 'http-equiv="refresh" content="0; url=/research/pt/#'
+done
+
 [ "$fail" -eq 0 ] && echo "check-site: OK"
 exit "$fail"
