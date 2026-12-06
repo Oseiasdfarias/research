@@ -1,0 +1,7 @@
+{%- assign b = t.research.blocks | where: "id", include.id | first -%}
+{%- assign cx = include.w | divided_by: 2 | plus: include.x -%}
+<g class="node{% if include.dash %} dashed{% endif %}" id="node-{{ b.id }}" tabindex="0" role="button" aria-controls="panel-{{ b.id }}" aria-expanded="false" aria-label="{{ b.title }}: {{ b.tag }}">
+  <rect x="{{ include.x }}" y="{{ include.y }}" width="{{ include.w }}" height="{{ include.h }}" filter="url(#sd)"{% if include.dash %} stroke-dasharray="5 3"{% endif %}/>
+  <text class="ttl" x="{{ cx }}" y="{{ include.y | plus: 21 }}" text-anchor="middle">{{ b.title }}</text>
+  <text class="tag" x="{{ cx }}" y="{{ include.y | plus: 38 }}" text-anchor="middle">{{ b.tag }}</text>
+</g>

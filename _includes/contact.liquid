@@ -1,0 +1,16 @@
+{%- assign email_parts = site.data.profile.email | split: "@" -%}
+<section class="sec" id="contact">
+  {% include section-heading.liquid num="06" title=t.contact.title %}
+  <div class="contact-grid">
+    <div class="panelbox">
+      <p>{{ t.contact.text }}</p>
+      <p><span class="mono">{{ t.contact.email_label }}:</span>
+        <a class="email" href="mailto:{{ site.data.profile.email | encode_email }}">{{ email_parts[0] }} [at] {{ email_parts[1] }}</a></p>
+    </div>
+    <ul class="ids">
+      {%- for l in t.contact.links %}
+      <li><span class="label">{{ l.label }}</span><a href="{{ site.data.profile.links[l.link] }}">{{ l.value }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

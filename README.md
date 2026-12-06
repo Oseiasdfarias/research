@@ -1,24 +1,32 @@
 # Oséias D. de Farias: research website
 
-Source of [oseiasdfarias.github.io/research](https://oseiasdfarias.github.io/research/), built with [al-folio](https://github.com/alshedivat/al-folio) (MIT).
+Source of [oseiasdfarias.github.io/research](https://oseiasdfarias.github.io/research/): a single page built with Jekyll, with its own layout and a Simulink-style look (blocks, ports and signal wires). English is the default, at the root; Portuguese lives under `/pt/`, via [jekyll-polyglot](https://github.com/untra/polyglot).
 
 ## Where to edit
 
-- Publications: `_bibliography/papers.bib`
-- Home page: `_pages/about.md` and `_pages/pt/about.md`
-- Research areas: `_projects/` and `_projects/pt/`
-- CV: `_data/cv.yml` and `_data/cv_pt.yml`
-- Social links: `_data/socials.yml`
+- Page text, in both languages: `_data/content/en.yml` and `_data/content/pt.yml`. Both files must have the same keys; `bin/check-site.sh` fails otherwise.
+- Name, email, photo, links and IDs: `_data/profile.yml`
+- Publications: `_bibliography/papers.bib`. The `note` field (`Accepted`, `Preprint in preparation`, `Draft`) becomes the status label, translated through `publications.status` in the content files.
+- Old addresses that redirect to a section: `_data/redirects.yml`
+- Look: `assets/css/main.css`. Interactions (research diagram, current section in the menu): `assets/js/site.js`.
+- Research diagram: `_includes/research.liquid` (positions) and `research.blocks` in the content files (text).
 
-English pages live at the root and Portuguese pages under `/pt/`, using [jekyll-polyglot](https://github.com/untra/polyglot). A page and its translation share the same `permalink`.
+## Run locally
 
-## Local overrides
+```bash
+BUNDLE_PATH=vendor/bundle bundle install
+BUNDLE_PATH=vendor/bundle bundle exec jekyll serve --livereload
+```
 
-- `_includes/header.liquid`: copy of the `al_folio_core` 1.0.15 header with one addition, the language switch. Compare it with the gem when upgrading.
-- `_plugins/localized_site.rb`: per-language configuration, CV data, and labels the gems hard-code in English.
+The site opens at http://127.0.0.1:4000/research/. On this machine the system `bundle` points to a removed Ruby; use `bundle3.2` instead.
+
+## Checks
+
+- `bin/check-site.sh` checks the built `_site`: content in both languages, publications, redirects, and things that must never ship (template leftovers, PDFs, unconfirmed venues).
+- `bin/screenshot.py <url> <width> <height> <out.png> [--full]` takes screenshots with a real viewport (needs the Python package `playwright`).
 
 ## Publishing
 
-Pushing to `develop` builds the site and publishes it to the `gh-pages` branch.
+Pushing to `develop` builds the site, runs `bin/check-site.sh`, and publishes `_site` to the `gh-pages` branch. Pull requests to `develop` build and check without publishing.
 
-After a local build, `bin/check-site.sh` checks for leftover template content and missing pages.
+Fonts (Space Grotesk, JetBrains Mono) are self-hosted under the SIL Open Font License; see `assets/fonts/`.

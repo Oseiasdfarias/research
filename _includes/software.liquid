@@ -1,0 +1,17 @@
+<section class="sec" id="software">
+  {% include section-heading.liquid num="04" title=t.software.title %}
+  <div class="cards">
+    {%- for s in t.software.items %}
+    <article class="card">
+      <span class="when">{{ s.year }}</span>
+      <h3>{{ s.name }}</h3>
+      <p>{{ s.text }}</p>
+      {%- if s.links.size > 0 %}
+      <div class="links">
+        {%- for l in s.links %}{% include block-button.liquid label=l.label url=l.url class="small" %}{% endfor %}
+      </div>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>

@@ -1,0 +1,22 @@
+---
+---
+{%- assign t = site.data.content[site.active_lang] -%}
+{%- capture authors -%}
+{%- for a in entry.author_array -%}
+{%- assign last = a.last | remove: "{" | remove: "}" -%}
+{%- if last == "others" -%}et al
+{%- else -%}
+{%- capture initials -%}{%- assign parts = a.first | split: " " -%}{%- for part in parts -%}{%- assign c = part | slice: 0 -%}{%- assign lc = c | downcase -%}{%- if c != lc %}{{ c | append: ". " }}{% endif -%}{%- endfor -%}{%- endcapture -%}
+{%- assign name = initials | append: last -%}
+{%- if site.scholar.last_name contains last %}<strong class="me">{{ name }}</strong>{% else %}{{ name }}{% endif -%}
+{%- endif -%}
+{%- unless forloop.last %}, {% endunless -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign venue = entry.booktitle | default: entry.journal | default: entry.school -%}
+<div class="pub" id="{{ entry.key }}">
+  {{ authors }}. <em class="title">{{ entry.title }}</em>.
+  {%- if venue %} <span class="venue">{{ venue }}{% if entry.address %}, {{ entry.address }}{% endif %}</span>,{% endif %} {{ entry.year }}.
+  {%- if entry.note %} <span class="status">{{ t.publications.status[entry.note] | default: entry.note }}</span>{% endif %}
+  {%- if entry.html %} <span class="links"><a href="{{ entry.html }}">{{ t.publications.link_label }}</a></span>{% endif %}
+</div>

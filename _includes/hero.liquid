@@ -1,0 +1,33 @@
+<section id="about" class="intro" aria-labelledby="hero-name">
+  <div class="hero">
+    <img src="{{ site.data.profile.photo | relative_url }}" alt="{{ t.hero.photo_alt }}" width="1079" height="1080">
+    <div class="t">
+      <div class="t-in">
+        <p class="kicker mono">{{ t.hero.kicker }}</p>
+        <h1 id="hero-name">{{ site.data.profile.name }}</h1>
+        <p class="subtitle">{{ t.hero.subtitle }}</p>
+        <p class="lead-in">{{ t.hero.lead }}</p>
+        <ul class="hero-facts">
+          {%- for f in t.hero.facts %}
+          <li><span class="k">{{ f.k }}</span><span class="w" aria-hidden="true"></span><span class="v">{{ f.v }}</span></li>
+          {%- endfor %}
+        </ul>
+        <p class="buttons">
+          {%- for b in t.hero.buttons %}
+          {%- assign url = site.data.profile.links[b.link] %}
+          {% include block-button.liquid label=b.label url=url %}
+          {%- endfor %}
+        </p>
+      </div>
+      <a class="scroll mono" href="#about-more" aria-label="{{ t.hero.scroll }}">▾ {{ t.hero.scroll }}</a>
+    </div>
+  </div>
+  <div class="sec about-more" id="about-more">
+    {% include section-heading.liquid num="01" title=t.hero.title %}
+    <div class="cols">
+      {%- for p in t.hero.bio %}
+      <p>{{ p }}</p>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

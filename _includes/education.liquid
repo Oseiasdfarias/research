@@ -1,0 +1,12 @@
+<section class="sec" id="education">
+  {% include section-heading.liquid num="05" title=t.education.title %}
+  {% include timeline.liquid items=t.education.degrees %}
+  <h3 class="subhead">{{ t.education.projects_title }}</h3>
+  {% include timeline.liquid items=t.education.projects %}
+  <h3 class="subhead">{{ t.education.other_title }}</h3>
+  <ul class="plain">
+    {%- for o in t.education.other %}
+    <li><span class="when">{{ o.period }}</span>{{ o.text }}</li>
+    {%- endfor %}
+  </ul>
+</section>

@@ -1,0 +1,10 @@
+# Old al-folio addresses and the home-page section each one now points to.
+/publications/: publications
+/cv/: education
+/repositories/: software
+/areas/: research
+/areas/antifragility/: research
+/areas/multi-agent-supervision/: research
+/areas/predictive-control/: research
+/areas/deep-reinforcement-learning/: research
+/areas/digital-twins/: research

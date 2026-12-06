@@ -1,0 +1,148 @@
+# Texto em português da página inicial. As chaves devem ser as mesmas de _data/content/en.yml.
+nav:
+  - { id: about, label: sobre }
+  - { id: research, label: pesquisa }
+  - { id: publications, label: publicações }
+  - { id: software, label: software }
+  - { id: education, label: formação }
+  - { id: contact, label: contato }
+
+lang_switch:
+  label: EN
+  title: View in English
+  href: /
+
+hero:
+  title: Sobre
+  photo_alt: Foto de Oséias D. de Farias
+  kicker: "// controle · eletrônica de potência · IA agêntica"
+  subtitle: Mestrando em Engenharia Elétrica e de Informação (UFABC) e em Computação Aplicada (UFPA)
+  lead: Trabalho com controle antifrágil, ou seja, sistemas de controle que detectam falhas e se reconfiguram sozinhos, com foco na adaptação segura de controladores propostos por agentes baseados em LLMs.
+  facts:
+    - { k: UFABC, v: Mestrado em Engenharia Elétrica e de Informação }
+    - { k: UFPA, v: Mestrado em Computação Aplicada }
+    - { k: AFOSR, v: Projeto Artificial Anti-fragility · bolsista FUNDEP }
+  scroll: role
+  bio:
+    - Na UFABC, sou pesquisador bolsista (FUNDEP) no projeto Artificial Anti-fragility, uma parceria com o Air Force Office of Scientific Research (AFOSR, EUA), e trabalho com supervisão multiagente, detecção de falhas e validação Hardware-in-the-Loop. Na UFPA, estudo controle preditivo e aprendizado por reforço profundo para eletrônica de potência.
+    - Mantenho o Synapsys, um framework Python de código aberto para controle e aprendizado de máquina com simulação MIL/SIL/HIL. Meus trabalhos de engenharia estão no meu <a href="https://oseiasdfarias.github.io/">portfólio</a>.
+  buttons:
+    - { label: CV, link: lattes }
+    - { label: Scholar, link: scholar }
+    - { label: ORCID, link: orcid }
+
+research:
+  title: Pesquisa
+  intro: Minha pesquisa pode ser lida como uma malha fechada. Selecione um bloco para ver o que faço nele.
+  hint: selecione um bloco
+  blocks:
+    - id: agentic
+      title: Agentic AI
+      tag: agentes LLM · supervisão
+      text: Supervisores formados por agentes LLM (CrewAI) executam um ciclo percepção–raciocínio–ação e propõem reconfigurações do controlador, verificadas antes de chegarem à planta.
+    - id: control
+      title: MPC · Deep RL
+      tag: controle antifrágil
+      text: Controle preditivo com conjunto finito de controle (FCS-MPC) e aprendizado por reforço profundo sem modelo para conversores e inversores, buscando controladores que melhoram sob estresse.
+    - id: plant
+      title: Conversor de potência
+      tag: buck · inversor 3φ
+      text: "As plantas estudadas: um conversor CC–CC buck e um inversor trifásico conectado à rede."
+    - id: fault
+      title: Falha f(t)
+      tag: estressores
+      text: Falhas e perturbações paramétricas, tratadas como estressores com os quais a malha fechada deve aprender.
+    - id: fdi
+      title: ID online · FDI
+      tag: ARX · RLS · EKF/UKF · CUSUM
+      text: Identificação ARX online por mínimos quadrados recursivos, e detecção e isolamento de falhas com filtros de Kalman estendido/unscented e CUSUM.
+    - id: twin
+      title: Gêmeo digital · HIL
+      tag: laboratórios virtuais · FPGA/FPAA
+      text: Gêmeos digitais e laboratórios virtuais para o ensino, e validação Hardware-in-the-Loop em FPGA e FPAA.
+
+publications:
+  title: Publicações
+  intro: Os títulos ficam no idioma original.
+  status:
+    Accepted: Aceito
+    Preprint in preparation: Preprint em preparação
+    Draft: Rascunho
+  link_label: registro
+  other_title: Relatórios e apresentações
+  other:
+    - { year: "2023", text: "<em>Estudo de Objetos Astrofísicos Via Rádio Telescópio Caseiro</em>. Relatório técnico-científico PIBIC, UFPA." }
+    - { year: "2023", text: "<em>Como construir um Radiotelescópio</em>. Seminário, LACUT, UFPA Tucuruí." }
+  scholar_label: Lista completa no Google Scholar
+
+software:
+  title: Software
+  items:
+    - name: Synapsys
+      year: "2026"
+      text: Framework Python para modelagem e simulação em tempo real de sistemas de controle e inteligência artificial, com simulação MIL/SIL/HIL.
+      links:
+        - { label: PyPI, url: "https://pypi.org/project/synapsys/" }
+        - { label: GitHub, url: "https://github.com/synapsys-lab/synapsys" }
+    - name: animaflow
+      year: "2026"
+      text: Diagramas e fluxogramas de arquitetura declarativos, animados e programáveis em Python.
+      links: []
+    - name: LabVirtual
+      year: "2023"
+      text: Laboratório virtual de sistemas de controle com VPython, com Raphael Teixeira e Yuri de Oliveira Cota.
+      links: []
+    - name: Aquisição do aeropêndulo
+      year: "2023"
+      text: Sistema de aquisição de dados e plotagem gráfica em tempo real de um aeropêndulo.
+      links: []
+
+education:
+  title: Formação
+  degrees:
+    - period: 2025 –
+      title: Mestrado em Engenharia Elétrica e de Informação
+      place: Universidade Federal do ABC (UFABC)
+      detail: "Tema: Antifragilidade Artificial. Orientador: Alain Segundo Potts. Bolsa FUNDEP."
+    - period: 2025 –
+      title: Mestrado profissional em Computação Aplicada
+      place: Universidade Federal do Pará (UFPA)
+      detail: "Tema: aprendizado por reforço em abordagens sem modelo para controle preditivo adaptativo de inversores de frequência. Orientador: Raphael Barros Teixeira."
+    - period: 2017 – 2024
+      title: Graduação em Engenharia Elétrica
+      place: Universidade Federal do Pará (UFPA), Tucuruí
+      detail: 'TCC: protótipo e gêmeo digital para um laboratório virtual de modelagem e controle de sistemas dinâmicos (<a href="https://bdm.ufpa.br/handle/prefix/6944">BDM/UFPA</a>). Orientador: Raphael Barros Teixeira.'
+    - period: 2012 – 2016
+      title: Técnico em Eletrotécnica
+      place: Instituto Federal do Pará (IFPA), Tucuruí
+      detail: ""
+  projects_title: Projetos de pesquisa
+  projects:
+    - period: 2025 –
+      title: Artificial Anti-fragility in Control Systems
+      place: UFABC & AFOSR · FUNDEP
+      detail: Pesquisador (bolsista FUNDEP). Arquiteturas de controle antifrágeis que reconfiguram controladores por meio de agentes de IA e hardware reconfigurável (FPAA/FPGA).
+    - period: 2022 – 2023
+      title: Estudo de objetos astrofísicos via radiotelescópio caseiro
+      place: UFPA · LACUT
+      detail: Bolsa de iniciação científica (PIBIC).
+  other_title: Prêmios e bancas
+  other:
+    - { period: "2025", text: "Banca de TCC em Engenharia Elétrica, UFPA (Francisco Rodrigo Costa da Silva)." }
+    - { period: "2019", text: "Concurso de Protótipos, Arduino Day 2019, IFPA." }
+
+contact:
+  title: Contato
+  text: O melhor jeito de falar comigo é por e-mail.
+  email_label: E-mail
+  links:
+    - { label: ORCID, value: 0009-0005-4960-0271, link: orcid }
+    - { label: ResearcherID, value: OSH-1631-2025, link: researcherid }
+    - { label: Lattes, value: "2199717385351494", link: lattes }
+    - { label: Google Scholar, value: 3fN8JdcAAAAJ, link: scholar }
+    - { label: GitHub, value: Oseiasdfarias, link: github }
+    - { label: LinkedIn, value: oseiasfarias, link: linkedin }
+    - { label: Portfólio, value: oseiasdfarias.github.io, link: portfolio }
+
+footer:
+  text: Feito com Jekyll. Hospedado no GitHub Pages.
