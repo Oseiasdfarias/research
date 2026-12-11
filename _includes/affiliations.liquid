@@ -1,0 +1,9 @@
+{%- assign logos = site.data.profile.logos -%}
+<div class="affil">
+  <ul>
+    {%- for id in site.data.profile.affiliations %}
+    {%- assign l = logos[id] %}
+    <li><span class="logo-blk{% if l.wide %} wide{% endif %}" title="{{ l.name }}"><img src="{{ l.src | relative_url }}" alt="{{ l.name }}"></span></li>
+    {%- endfor %}
+  </ul>
+</div>

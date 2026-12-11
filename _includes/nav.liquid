@@ -1,9 +1,11 @@
 <nav class="topnav" aria-label="{{ t.hero.title }}">
   <a class="brand" href="#top">{{ site.data.profile.name }}</a>
-  <ol>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="{{ t.nav_menu.open }}"><span aria-hidden="true">≡</span> {{ t.nav_menu.label }}</button>
+  <ol id="nav-list">
     {%- for item in t.nav %}
     <li><a href="#{{ item.id }}"><b>{{ forloop.index | prepend: '0' }}</b> {{ item.label }}</a></li>
     {%- endfor %}
   </ol>
   <a class="lang" {% static_href %}href="{{ t.lang_switch.href | relative_url }}"{% endstatic_href %} hreflang="{% if site.active_lang == 'pt' %}en{% else %}pt{% endif %}" title="{{ t.lang_switch.title }}">{{ t.lang_switch.label }}</a>
+  <span class="progress" aria-hidden="true"></span>
 </nav>

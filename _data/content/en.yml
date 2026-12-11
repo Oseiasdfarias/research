@@ -7,6 +7,8 @@ nav:
   - { id: education, label: education }
   - { id: contact, label: contact }
 
+nav_menu: { label: menu, open: Open the section menu }
+
 lang_switch:
   label: PT
   title: Ver em português
@@ -21,10 +23,10 @@ hero:
   facts:
     - { k: UFABC, v: M.Sc. Electrical and Information Engineering }
     - { k: UFPA, v: M.Sc. Applied Computing }
-    - { k: AFOSR, v: Artificial Anti-fragility project · FUNDEP scholar }
+    - { k: Project, v: Artificial Anti-fragility · FUNDEP scholar }
   scroll: scroll
   bio:
-    - At UFABC I am a FUNDEP research scholar in the Artificial Anti-fragility project, a partnership with the U.S. Air Force Office of Scientific Research (AFOSR), working on multi-agent supervision, fault detection and Hardware-in-the-Loop validation. At UFPA I study model predictive control and deep reinforcement learning for power electronics.
+    - At UFABC I am a research scholar in the Artificial Anti-fragility project, funded by the U.S. Air Force Office of Scientific Research (AFOSR) and managed by FUNDEP, working on multi-agent supervision, fault detection and Hardware-in-the-Loop validation. At UFPA I study model predictive control and deep reinforcement learning for power electronics.
     - I maintain Synapsys, an open-source Python framework for control and machine learning with MIL/SIL/HIL simulation. My engineering work is in my <a href="https://oseiasdfarias.github.io/">portfolio</a>.
   buttons:
     - { label: CV, link: lattes }
@@ -103,28 +105,34 @@ education:
     - period: 2025 –
       title: M.Sc. in Electrical and Information Engineering
       place: Federal University of ABC (UFABC)
+      logo: ufabc
       detail: "Thesis: Artificial Antifragility. Advisor: Alain Segundo Potts. FUNDEP scholarship."
     - period: 2025 –
       title: Professional M.Sc. in Applied Computing
       place: Federal University of Pará (UFPA)
+      logo: ufpa
       detail: "Thesis: model-free reinforcement learning for adaptive predictive control of frequency inverters. Advisor: Raphael Barros Teixeira."
     - period: 2017 – 2024
       title: B.Sc. in Electrical Engineering
       place: Federal University of Pará (UFPA), Tucuruí
+      logo: ufpa
       detail: 'Final project: prototype and digital twin for a virtual lab on modelling and control of dynamic systems (<a href="https://bdm.ufpa.br/handle/prefix/6944">BDM/UFPA</a>). Advisor: Raphael Barros Teixeira.'
     - period: 2012 – 2016
       title: Electrical Technician
       place: Federal Institute of Pará (IFPA), Tucuruí
+      logo: ifpa
       detail: ""
   projects_title: Research projects
   projects:
     - period: 2025 –
       title: Artificial Anti-fragility in Control Systems
-      place: UFABC & AFOSR · FUNDEP
+      place: UFABC · funded by AFOSR · managed by FUNDEP
+      logo: idra
       detail: Researcher (FUNDEP scholar). Antifragile control architectures that reconfigure controllers through AI agents and reconfigurable hardware (FPAA/FPGA).
     - period: 2022 – 2023
       title: Study of astrophysical objects via a DIY radio telescope
       place: UFPA · LACUT
+      logo: ufpa
       detail: Undergraduate research scholarship (PIBIC).
   other_title: Awards and service
   other:
@@ -145,4 +153,11 @@ contact:
     - { label: Portfolio, value: oseiasdfarias.github.io, link: portfolio }
 
 footer:
-  text: Built with Jekyll. Hosted on GitHub Pages.
+  kicker: "// output · y(t)"
+  title: Let's talk.
+  text: For research collaborations, invitations and questions about my work, write to me.
+  sections: Sections
+  profiles: Profiles
+  logos: Institutions and funding
+  text_built: Built with Jekyll. Hosted on GitHub Pages.
+  top: Back to top

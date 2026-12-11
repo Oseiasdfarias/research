@@ -1,6 +1,8 @@
 <ol class="timeline">
   {%- for i in include.items %}
-  <li>
+  {%- assign l = site.data.profile.logos[i.logo] %}
+  <li{% if l %} class="has-logo"{% endif %}>
+    {%- if l %}<span class="logo-blk sm"><img src="{{ l.src | relative_url }}" alt="" loading="lazy"></span>{% endif %}
     <span class="when">{{ i.period }}</span>
     <h3>{{ i.title }}</h3>
     <span class="place">{{ i.place }}</span>

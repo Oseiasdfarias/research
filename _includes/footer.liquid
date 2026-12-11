@@ -1,4 +1,48 @@
+{%- assign email_parts = site.data.profile.email | split: "@" -%}
+{%- assign logos = site.data.profile.logos -%}
 <footer class="foot">
-  <span>{{ site.data.profile.name }} · {{ 'now' | date: '%Y' }}</span>
-  <span>{{ t.footer.text }}</span>
+  <div class="foot-in">
+    <div class="foot-cta">
+      <p class="kicker mono">{{ t.footer.kicker }}</p>
+      <h2>{{ t.footer.title }}</h2>
+      <p class="foot-text">{{ t.footer.text }}</p>
+      <a class="blk foot-mail" href="mailto:{{ site.data.profile.email | encode_email }}">{{ email_parts[0] }} [at] {{ email_parts[1] }}</a>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h3 class="mono">{{ t.footer.sections }}</h3>
+        <ol>
+          {%- for item in t.nav %}
+          <li><a href="#{{ item.id }}"><b>{{ forloop.index | prepend: '0' }}</b> {{ item.label }}</a></li>
+          {%- endfor %}
+        </ol>
+      </div>
+      <div>
+        <h3 class="mono">{{ t.footer.profiles }}</h3>
+        <ul>
+          {%- for l in t.contact.links %}
+          <li><a href="{{ site.data.profile.links[l.link] }}">{{ l.label }} <svg class="ext" aria-hidden="true" viewBox="0 0 10 10" width="9" height="9"><path d="M2.5 7.5 7.5 2.5M3.5 2.5h4v4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <div>
+        <h3 class="mono">{{ t.footer.logos }}</h3>
+        <ul class="foot-logos">
+          {%- for id in site.data.profile.affiliations %}
+          {%- assign l = logos[id] %}
+          <li><span class="logo-blk{% if l.wide %} wide{% endif %}" title="{{ l.name }}"><img src="{{ l.src | relative_url }}" alt="{{ l.name }}" loading="lazy"></span></li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bar mono">
+    <span>© {{ 'now' | date: '%Y' }} {{ site.data.profile.name }}</span>
+    <span>{{ t.footer.text_built }}</span>
+    <span class="foot-links">
+      <a {% static_href %}href="{{ t.lang_switch.href | relative_url }}"{% endstatic_href %} hreflang="{% if site.active_lang == 'pt' %}en{% else %}pt{% endif %}" title="{{ t.lang_switch.title }}">{{ t.lang_switch.label }}</a>
+      <a href="#top">↑ {{ t.footer.top }}</a>
+    </span>
+  </div>
 </footer>
+<a class="totop mono" href="#top" aria-label="{{ t.footer.top }}" title="{{ t.footer.top }}">↑</a>
