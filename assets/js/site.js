@@ -35,6 +35,32 @@
     io.observe(root);
   }
 
+  // Section menu on small screens, and the scroll-progress line under the bar.
+  function initMenu() {
+    var nav = document.querySelector(".topnav");
+    if (!nav) return;
+    var btn = nav.querySelector(".menu-btn");
+    nav.classList.add("has-js");
+    function setOpen(on) {
+      nav.classList.toggle("is-open", on);
+      btn.setAttribute("aria-expanded", on ? "true" : "false");
+    }
+    btn.addEventListener("click", function () { setOpen(!nav.classList.contains("is-open")); });
+    nav.querySelectorAll("ol a").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { setOpen(false); btn.focus(); }
+    });
+    document.addEventListener("click", function (e) { if (!nav.contains(e.target)) setOpen(false); });
+
+    function progress() {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      nav.style.setProperty("--progress", max > 0 ? Math.min(1, window.scrollY / max).toFixed(4) : 0);
+    }
+    window.addEventListener("scroll", progress, { passive: true });
+    window.addEventListener("resize", progress);
+    progress();
+  }
+
   function initNav() {
     var links = document.querySelectorAll(".topnav ol a");
     if (!("IntersectionObserver" in window) || !links.length) return;
@@ -54,6 +80,24 @@
     });
   }
 
+  // Back-to-top button appears once the first screen is scrolled past.
+  function initToTop() {
+    var btn = document.querySelector(".totop");
+    if (!btn) return;
+    var foot = document.querySelector(".foot-bar");
+    // Hidden on the first screen, and again once the footer (which has its own link) is in view.
+    function update() {
+      var past = window.scrollY > window.innerHeight * 0.8;
+      var atFoot = foot && foot.getBoundingClientRect().top < window.innerHeight;
+      btn.classList.toggle("is-shown", past && !atFoot);
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    btn.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo({ top: 0 }); });
+    update();
+  }
+
   document.querySelectorAll("[data-diagram]").forEach(initDiagram);
+  initMenu();
   initNav();
+  initToTop();
 })();

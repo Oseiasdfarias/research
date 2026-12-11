@@ -11,3 +11,15 @@ links:
   github: https://github.com/Oseiasdfarias
   linkedin: https://www.linkedin.com/in/oseiasfarias
   portfolio: https://oseiasdfarias.github.io/
+
+# Logos of institutions, labs and projects (assets/img/logos). Content items point here by id.
+logos:
+  ufabc: { src: /assets/img/logos/ufabc.webp, name: UFABC }
+  ufpa:  { src: /assets/img/logos/ufpa.webp,  name: UFPA }
+  ifpa:  { src: /assets/img/logos/ifpa.webp,  name: IFPA }
+  lince: { src: /assets/img/logos/lince.webp, name: LINCE }
+  idra:  { src: /assets/img/logos/idra.webp,  name: IDRA }
+  afosr: { src: /assets/img/logos/afosr.webp, name: AFOSR, wide: true }
+
+# Logo strip in the hero, under the link buttons, in this order.
+affiliations: [ufabc, ufpa, lince, afosr]

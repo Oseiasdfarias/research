@@ -84,6 +84,14 @@ done
 has "$SITE/index.html" 'Researcher \(FUNDEP scholar\)'
 has "$SITE/pt/index.html" 'Pesquisador \(bolsista FUNDEP\)'
 
+# --- Logos -------------------------------------------------------------------------------
+for r in $ROOTS; do
+  has "$r/index.html" 'class="affil"'; has "$r/index.html" 'class="totop'
+  for l in ufabc ufpa ifpa lince idra afosr; do has "$r/index.html" "img/logos/$l\.webp"; done
+  [ "$(grep -o 'class="has-logo"' "$r/index.html" | wc -l)" -eq 6 ] || fail "6 timeline logos in $r"
+done
+for l in ufabc ufpa ifpa lince idra afosr; do need "$SITE/assets/img/logos/$l.webp"; done
+
 # --- Hero fits the first screen ----------------------------------------------------------
 for r in $ROOTS; do has "$r/index.html" 'class="hero-facts"'; has "$r/index.html" 'class="sec about-more"'; done
 has "$SITE/assets/css/main.css" '100svh'

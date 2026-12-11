@@ -7,6 +7,8 @@ nav:
   - { id: education, label: formação }
   - { id: contact, label: contato }
 
+nav_menu: { label: menu, open: Abrir o menu de seções }
+
 lang_switch:
   label: EN
   title: View in English
@@ -21,10 +23,10 @@ hero:
   facts:
     - { k: UFABC, v: Mestrado em Engenharia Elétrica e de Informação }
     - { k: UFPA, v: Mestrado em Computação Aplicada }
-    - { k: AFOSR, v: Projeto Artificial Anti-fragility · bolsista FUNDEP }
+    - { k: Projeto, v: Artificial Anti-fragility · bolsista FUNDEP }
   scroll: role
   bio:
-    - Na UFABC, sou pesquisador bolsista (FUNDEP) no projeto Artificial Anti-fragility, uma parceria com o Air Force Office of Scientific Research (AFOSR, EUA), e trabalho com supervisão multiagente, detecção de falhas e validação Hardware-in-the-Loop. Na UFPA, estudo controle preditivo e aprendizado por reforço profundo para eletrônica de potência.
+    - Na UFABC, sou pesquisador bolsista no projeto Artificial Anti-fragility, financiado pelo Air Force Office of Scientific Research (AFOSR, EUA) com recursos geridos pela FUNDEP, e trabalho com supervisão multiagente, detecção de falhas e validação Hardware-in-the-Loop. Na UFPA, estudo controle preditivo e aprendizado por reforço profundo para eletrônica de potência.
     - Mantenho o Synapsys, um framework Python de código aberto para controle e aprendizado de máquina com simulação MIL/SIL/HIL. Meus trabalhos de engenharia estão no meu <a href="https://oseiasdfarias.github.io/">portfólio</a>.
   buttons:
     - { label: CV, link: lattes }
@@ -103,28 +105,34 @@ education:
     - period: 2025 –
       title: Mestrado em Engenharia Elétrica e de Informação
       place: Universidade Federal do ABC (UFABC)
+      logo: ufabc
       detail: "Tema: Antifragilidade Artificial. Orientador: Alain Segundo Potts. Bolsa FUNDEP."
     - period: 2025 –
       title: Mestrado profissional em Computação Aplicada
       place: Universidade Federal do Pará (UFPA)
+      logo: ufpa
       detail: "Tema: aprendizado por reforço em abordagens sem modelo para controle preditivo adaptativo de inversores de frequência. Orientador: Raphael Barros Teixeira."
     - period: 2017 – 2024
       title: Graduação em Engenharia Elétrica
       place: Universidade Federal do Pará (UFPA), Tucuruí
+      logo: ufpa
       detail: 'TCC: protótipo e gêmeo digital para um laboratório virtual de modelagem e controle de sistemas dinâmicos (<a href="https://bdm.ufpa.br/handle/prefix/6944">BDM/UFPA</a>). Orientador: Raphael Barros Teixeira.'
     - period: 2012 – 2016
       title: Técnico em Eletrotécnica
       place: Instituto Federal do Pará (IFPA), Tucuruí
+      logo: ifpa
       detail: ""
   projects_title: Projetos de pesquisa
   projects:
     - period: 2025 –
       title: Artificial Anti-fragility in Control Systems
-      place: UFABC & AFOSR · FUNDEP
+      place: UFABC · financiamento AFOSR · gestão FUNDEP
+      logo: idra
       detail: Pesquisador (bolsista FUNDEP). Arquiteturas de controle antifrágeis que reconfiguram controladores por meio de agentes de IA e hardware reconfigurável (FPAA/FPGA).
     - period: 2022 – 2023
       title: Estudo de objetos astrofísicos via radiotelescópio caseiro
       place: UFPA · LACUT
+      logo: ufpa
       detail: Bolsa de iniciação científica (PIBIC).
   other_title: Prêmios e bancas
   other:
@@ -145,4 +153,11 @@ contact:
     - { label: Portfólio, value: oseiasdfarias.github.io, link: portfolio }
 
 footer:
-  text: Feito com Jekyll. Hospedado no GitHub Pages.
+  kicker: "// saída · y(t)"
+  title: Vamos conversar?
+  text: Para colaborações em pesquisa, convites e dúvidas sobre os trabalhos, escreva para mim.
+  sections: Seções
+  profiles: Perfis
+  logos: Instituições e financiamento
+  text_built: Feito com Jekyll. Hospedado no GitHub Pages.
+  top: Voltar ao topo
